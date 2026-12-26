@@ -1,7 +1,7 @@
 # Yunus Öztürk
 
 **Computer Engineer** · Cybersecurity & Software Development  
-[LinkedIn](https://www.linkedin.com/in/yynsozturk/) · [Watch my VR welding demo](https://youtu.be/ZkQmCatRE-o)
+[LinkedIn](https://www.linkedin.com/in/yynsozturk/) 
 
 I build tools for learning and practice, from translating a subtitle without leaving a video to controlling a welding torch in VR. My cybersecurity work focuses on investigating alerts and making sense of system logs.
 
